@@ -1,6 +1,6 @@
-# Guides communs — 5 projets d'ingénierie IA, en local et gratuits
+# Guides communs — 6 projets d'ingénierie IA, en local et gratuits
 
-Ce dépôt contient les guides communs à 5 projets d'apprentissage : appels d'API de modèles, recherche dans des documents (RAG), agents avec outils, vision, banc d'essai. Tout tourne en local avec des modèles ouverts, sans abonnement et sans but commercial.
+Ce dépôt contient les guides communs à 6 projets d'apprentissage : appels d'API de modèles, recherche dans des documents (RAG), agents avec outils, vision, banc d'essai, génération d'images. Tout tourne en local avec des modèles ouverts, sans abonnement et sans but commercial.
 
 > **Qui a fait quoi.** Ces guides sont des modules de cours produits par Claude Code (Anthropic), modèle Claude Fable 5.2, créés le 25/11/2026, à partir de sources officielles citées dans chaque document. Le code des projets est écrit par Charles Burgy.
 
@@ -21,7 +21,7 @@ Le script [verifier_installation.py](verifier_installation.py) contrôle que le 
 python verifier_installation.py
 ```
 
-## Les 5 projets
+## Les 6 projets
 
 | N° | Dépôt | Thème | Ce qu'on y apprend |
 |---|---|---|---|
@@ -30,8 +30,11 @@ python verifier_installation.py
 | 3 | [03-agent-supersonique](https://github.com/burgycharlespro-lab/03-agent-supersonique) | Écoulements supersoniques | Appel d'outils, boucle d'agent, garde-fous, serveur MCP |
 | 4 | [04-escrime-video](https://github.com/burgycharlespro-lab/04-escrime-video) | Escrime | Vision, apprentissage classique, API web, tests automatiques |
 | 5 | [05-jeu-figurines](https://github.com/burgycharlespro-lab/05-jeu-figurines) | Jeux de figurines | Agents avec état, multi-agents, banc d'essai, traces |
+| 6 | [06-univers-visuel-ia](https://github.com/burgycharlespro-lab/06-univers-visuel-ia) | Jeu vidéo | Génération d'images (SDXL), entraînement de LoRA sur 8 Go, ComfyUI piloté en Python, interface Gradio |
 
 Chaque dépôt contient son cours complet (`COURS.md`) et son journal d'apprentissage.
+
+> **Projet 6, à part.** Il n'utilise pas Ollama mais une carte graphique NVIDIA (prévu pour une RTX 5060 de 8 Go), avec ComfyUI et OneTrainer. Son installation est décrite dans son propre cours, séance 0. Module de cours produit par Claude Code (Anthropic), modèle Claude Opus 5.5, le 11/12/2026.
 
 ## Les règles du jeu
 
